@@ -63,7 +63,7 @@ The workflows live in [`.github/workflows/`](../.github/workflows/):
 
 | Workflow | Runs on | What it does |
 | --- | --- | --- |
-| `rust.yml` | PRs to `main`, pushes to `main` | The checks above as separate jobs: `fmt`, `clippy`, `test` (Linux, Windows), `docs`, `msrv`, `deny`, `semver` |
+| `rust.yml` | PRs to `main`, pushes to `main` | The checks above as separate jobs: `fmt`, `clippy`, `test` (Linux), `docs`, `msrv`, `deny`, `semver` |
 | `pr-title.yml` | PRs | `conventional`: the PR title is a conventional commit |
 | `scheduled.yml` | Weekly, manual | New advisories against the locked dependencies, tests and clippy on beta and nightly |
 | `release.yml` | `v*` tag push | `publish`: publishes the crate to crates.io; then `release`: creates the GitHub Release with git-cliff notes |
